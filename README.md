@@ -1,5 +1,7 @@
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
+This repository is a fork of the official Odoo-Frepple repository: https://github.com/frePPLe/odoo
+
 Are you still using spreadsheets next to Odoo ?
 Frepple is bringing forecasting, inventory planning and production planning capabilities to Odoo.
 
